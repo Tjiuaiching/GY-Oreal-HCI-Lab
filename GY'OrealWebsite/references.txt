@@ -1,0 +1,9 @@
+GY’Oreal Project References
+
+Fonts:
+- Google Fonts, Playfair Display: https://fonts.google.com/specimen/Playfair+Display
+- Google Fonts, Poppins: https://fonts.google.com/specimen/Poppins
+
+Images:
+- Cosmetic product and section images generated using ChatGPT image generation for the GY’Oreal HCI project
+- Instagram, Youtube, Tiktok, Facebook icon downloaded from https://pngtree.com

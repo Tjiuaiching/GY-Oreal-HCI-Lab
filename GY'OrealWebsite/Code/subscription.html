@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <title>
+            GY'Oreal | Subscription
+        </title>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Nunito:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+        <link href="css/style.css" rel="stylesheet"/>
+    </head>
+    <body class="">
+        <header class="site-header">
+            <div class="nav-wrap">
+                <a class="logo" href="index.html">
+                    GY’Oreal
+                </a>
+                <button class="menu-button" id="menu-button" type="button">
+                    Menu
+                </button>
+                <nav class="main-nav" id="main-nav">
+                    <a class="" href="index.html">
+                        Home
+                    </a>
+                    <a class="" href="gallery.html">
+                        Gallery
+                    </a>
+                    <a class="" href="about.html">
+                        About Us
+                    </a>
+                    <a class="" href="tips.html">
+                        Tips &amp; Trends
+                    </a>
+                    <a class="active" href="subscription.html">
+                        Subscription
+                    </a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <section class="subscription-hero">
+                <div class="subscription-intro">
+                    <p class="eyebrow">
+                        Newsletter
+                    </p>
+                    <h1>
+                        Join the GY’Oreal Beauty Circle
+                    </h1>
+                    <p>
+                        Subscribe to our newsletter and be the first to receive exclusive offers, new product launches, beauty tips, and special offers.
+                    </p>
+                </div>
+                <div class="subscription-photo">
+                    <img alt="GY'Oreal newsletter hero image" src="assets/images/subscription-hero.jpg" style="object-position: 130% center; transform: scale(1.15);"/>
+                </div>
+            </section>
+            <section class="subscribe-layout">
+                <div class="benefit-list">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            ✦
+                        </div>
+                        <h2>
+                            Exclusive Offers
+                        </h2>
+                        <p>
+                            Be the first to learn about special discounts, promotions, and more.
+                        </p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            ☘
+                        </div>
+                        <h2>
+                            Beauty Tips &amp; Trends
+                        </h2>
+                        <p>
+                            Get expert beauty tips and the latest trends delivered to your inbox.
+                        </p>
+                    </div>
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            ♡
+                        </div>
+                        <h2>
+                            New Product Updates
+                        </h2>
+                        <p>
+                            Never miss our newest product launches and collections.
+                        </p>
+                    </div>
+                </div>
+                <form action="" class="subscription-form" id="subscription-form" method="get" novalidate="">
+                    <div class="form-input-container">
+                        <label for="full-name-input">
+                            Full Name *
+                        </label>
+                        <input id="full-name-input" name="full-name" placeholder="Enter your full name" type="text"/>
+                        <p class="form-error-text" id="name-error">
+                        </p>
+                    </div>
+                    <div class="form-input-container">
+                        <label for="email-input">
+                            Email Address *
+                        </label>
+                        <input id="email-input" name="email" placeholder="Enter your email address" type="text"/>
+                        <p class="form-error-text" id="email-error">
+                        </p>
+                    </div>
+                    <div class="form-input-container">
+                        <label for="category-input">
+                            Preferred Product Category *
+                        </label>
+                        <div class="select-box">
+                            <select id="category-input" name="category">
+                                <option value="">
+                                    Select a category
+                                </option>
+                                <option value="lip-products">
+                                    Lip Products
+                                </option>
+                                <option value="face-products">
+                                    Face Products
+                                </option>
+                                <option value="eye-products">
+                                    Eye Products
+                                </option>
+                                <option value="makeup-base">
+                                    Makeup Base
+                                </option>
+                            </select>
+                        </div>
+                        <p class="form-error-text" id="category-error">
+                        </p>
+                    </div>
+                    <div class="form-input-container">
+                        <p class="form-label">
+                            Newsletter Frequency *
+                        </p>
+                        <div class="radio-row">
+                            <input id="weekly-input" name="frequency" type="radio" value="weekly"/>
+                            <label for="weekly-input">
+                                Weekly
+                            </label>
+                        </div>
+                        <div class="radio-row">
+                            <input id="monthly-input" name="frequency" type="radio" value="monthly"/>
+                            <label for="monthly-input">
+                                Monthly
+                            </label>
+                        </div>
+                        <p class="form-error-text" id="frequency-error">
+                        </p>
+                    </div>
+                    <div class="checkbox-row">
+                        <input id="terms-input" name="terms" type="checkbox"/>
+                        <label for="terms-input">
+                            I agree to the
+                            <button class="text-button modal-open" data-modal="terms" type="button">
+                                Terms and Conditions
+                            </button>
+                            and
+                            <button class="text-button modal-open" data-modal="privacy" type="button">
+                                Privacy Policy
+                            </button>
+                            .
+                        </label>
+                    </div>
+                    <p class="form-error-text" id="terms-error">
+                    </p>
+                    <button class="primary-button form-button" type="submit">
+                        Subscribe Now
+                    </button>
+                    <p class="required-note">
+                        * Required fields
+                    </p>
+                </form>
+            </section>
+            <div class="modal-background" id="modal-background">
+                <div class="modal-box">
+                    <button class="modal-close" id="modal-close" type="button">
+                        ×
+                    </button>
+                    <h2 id="modal-title">
+                        Terms
+                    </h2>
+                    <p id="modal-text-one">
+                    </p>
+                    <p id="modal-text-two">
+                    </p>
+                    <button class="primary-button" id="modal-continue" type="button">
+                        Continue
+                    </button>
+                </div>
+            </div>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-wrap">
+                <div class="footer-brand">
+                    <h2>
+                        GY’Oreal
+                    </h2>
+                    <p>
+                        Makeup is not vanity. It is vision made visible.
+                    </p>
+                    <div class="small-line">
+                    </div>
+                    <p>
+                        Elegant beauty products made for confidence, softness, and everyday expression.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h3>
+                        Explore
+                    </h3>
+                    <a href="index.html">
+                        Home
+                    </a>
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+                    <a href="about.html">
+                        About Us
+                    </a>
+                    <a href="tips.html">
+                        Tips &amp; Trends
+                    </a>
+                </div>
+                <div class="footer-links footer-social">
+                    <h3>
+                        Follow Us
+                    </h3>
+                    <div class="social-row">
+                        <a aria-label="Instagram" href="#">
+                            <img alt="Instagram" src="assets/icons/instagram.png"/>
+                        </a>
+                        <a aria-label="Facebook" href="#">
+                            <img alt="Facebook" src="assets/icons/facebook.png"/>
+                        </a>
+                        <a aria-label="TikTok" href="#">
+                            <img alt="TikTok" src="assets/icons/tiktok.png"/>
+                        </a>
+                        <a aria-label="YouTube" href="#">
+                            <img alt="YouTube" src="assets/icons/youtube.png"/>
+                        </a>
+                    </div>
+                    <a class="newsletter-link" href="subscription.html">
+                        Newsletter
+                    </a>
+                    <p>
+                        Join our community for beauty tips, updates, and inspiration.
+                    </p>
+                </div>
+            </div>
+            <p class="copyright">
+                © 2026 GY’Oreal. All Rights Reserved.
+            </p>
+        </footer>
+        <script src="js/script.js">
+        </script>
+    </body>
+</html>

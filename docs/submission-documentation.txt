@@ -1,0 +1,133 @@
+Case
+
+GY’Oreal
+GY’Oreal is an elegant and modern makeup brand. Known for its sophisticated visual identity, soft lighting, and spacious layout style, GY’Oreal is planning to expand its digital reach by developing a complete company website. As the brand grows, GY’Oreal wants to strengthen its online presence so it can reach a wider audience and deliver a better experience to its customers. Because of this, GY’Oreal entrusts you as the web designer to create both the website prototype and the fully functional website.
+
+The requirements from GY’Oreal are described below:
+GY’Oreal wants you to design the website prototype of all five pages before making the HTML files. The website prototype will be created using Figma. Ensure the website prototype that you created is intentionally different with the website that you will make later, even if the themes are the same. Each page will contain header, navigation, content, and footer as its structure. Consider the color, layout, and consistency when designing the prototype.
+
+GY’Oreal wants you to build the website attractive, appealing, fully functional, and make sure the website is responsive. The website should be accessible using a mobile phone in a perfect way. To achieve that, use 5 kinds of CSS property and JavaScript. Use meta viewport tag and media screen rule that will be applied if the screen is below 768px screen width. 
+
+The website consists of five main pages. They are Home Page, Gallery Page, About Us Page, Tips and Trends Page, and Subscription Page. The requirements for each page are explained below:
+Home Page
+This page displays the featured makeup products from GY’Oreal. It also contains a brief introduction to the brand and its philosophy.
+Gallery Page
+This page provides a catalog of makeup products offered by GY’Oreal. Include the product name, image, and short description so visitors can clearly understand the items showcased.
+About Us Page
+This page contains information about the brand, including its background, values, and vision. The content should be relevant and represent GY’Oreal’s identity and story.
+Tips and Trends Page
+This page offers short articles about beauty trends, makeup techniques, and styling tips that can help users stay updated with the latest beauty insights.
+Subscription Page
+This page provides a subscription form for users to join GY’Oreal’s newsletter. Users must submit personal information such as full name, email, preferred product category, newsletter frequency, and a terms-and-privacy agreement. You are required to create five kinds of form components and implement five types of validation using JavaScript. The validation must not use regular expressions.
+Guidelines:
+Design your website by observing the principles of human and computer interaction. Set up your site as creative as possible but still strive for consistency.
+The website prototype must be designed using Figma and make sure to create some features, such as color and text style, effect, component, variant or interactive component, and navigation.
+Consider the color, font, size, and layout that you use to design the prototype and website.
+All pages mentioned in the requirement should be created based on your template design.
+Use only external CSS. Internal or inline CSS will not be marked.
+Use CSS box positioning to design your web structure, do not use table for the layout.
+Consider the language you use, including spelling and grammar, feel free to choose either Bahasa or English, but you cannot have both at the same time.
+Make your website responsive so it can deliver in any size, particularly for desktops, tablets, and mobile devices.
+Organize your files with subdirectories.
+Include references (link from a website, book, etc) that you use in creating the website.
+
+Documentation
+
+Home Page
+Figma
+
+
+Html
+
+
+
+Description:
+On the home page, both contains a brief introduction of GY’Oreal, and on the hero section, user can click the button to explore GY’Oreal products directly. Below the hero section, there’s a column that represent GY’Oreal customers, satisfaction rate, and customer ratings. This section will attract customer or visitor to trust GY’Oreal and its positive branding. There is feature products to highlight the bestseller products and represent it to the visitor, visitor can also view all products by clicking the ‘view all’ button. After that, there’s our philosophy section to introduce about GY’Oreal and its value. The last one, there’s a tips and trends section that recommend the visitor on homepage to read beauty tips from GY’Oreal. The button will direct the visitor to  ‘tips & trends’ page.
+In addition, the footer has a slogan and keyline to represent GY’Oreal brand and there is explore also follow us section to make the visitor easy and simple to navigate between pages beside using navigation bar.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gallery Page
+Figma
+ 
+
+
+
+
+
+
+
+
+
+
+
+Html
+
+
+Description:
+On Gallery Page, there’s a hero section to introduce the GY’Oreal products, and then visitor can filter the products by category : all, faces, eyes, lips, tools, and skincare. Each product card contain category tag, product’s name, a short description, and information key to make visitor understand the product easier.
+
+
+
+
+
+
+
+
+
+About Us Page
+Figma
+
+
+Html
+
+
+
+Description:On the about us page, it tells GY’Oreal in details, about its story, values, and vision. Visitor can see the description of the key values by hovering the text so it will give an interactive experience to the customer. On this section, there’re GY’Oreal pictures to represent GY’Oreal products.
+
+
+Tips&Trends Page
+Figma
+
+Html
+
+
+
+Description:
+On the tips & trends page, GY’Oreal provides a few articles related to beauty trends and tips to help people. Each article card, there is a category tag, date when the article written, approximation of time to read, the title, short description, and ‘read more’ button. When user click ‘read more’ button, it’ll direct the user to the article, the article made by point and short description also pro tip on each step. And then on the article page, there is a related article to suggest and encourage the reader to click and read more articles from GY’Oreal. Lastly, there’s a beauty quote on each article page.
+
+
+
+
+
+
+
+Subscription
+Figma
+
+
+Html
+
+
+Description:
+On the subscription page, user can subscribe to GY’Oreal newsletter to get the exclusive offers, promotion, and products information related to GY’Oreal. User must fill their full name and email address. User can choose their preferred product category and choose the frequency of receiving the newsletter. At the end, user must agree to GY’Oreal terms and conditions and privacy policy. User can read them first by clicking the ‘terms and conditions’ and ‘privacy policy’. If the user agreed and clicked the subscribe button, then it’ll pop up successful notification and redirect user to home page.
+
+
+Asset references:
+-Instagram, Youtube, Tiktok, and Facebook downloaded from https://pngtree.com
+-Icon and vectors uploaded using Figma Plugin ‘Iconify’
+-All image references (Figma and Website) are ai-generated using ChatGPT
+
+LINKS
+https://pngtree.com
